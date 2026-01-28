@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+matplotlib
+pymongo
+requests
+beautifulsoup4
+jupyter
